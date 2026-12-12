@@ -3,45 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Хронология Французской революции</title>
+    <title>Великая Французская Революция</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Навигационное меню -->
+    <nav>
+        <a href="#timeline-section">Хронология</a>
+        <a href="#people-section">Действующие лица</a>
+        <a href="#randomizer-section">Твоя роль</a>
+    </nav>
 
     <header>
         <h1>Великая Французская Революция</h1>
         <p>1789 — 1799. Свобода, равенство, братство.</p>
     </header>
 
-    <div class="timeline-container">
-        <!-- Левая часть: Лента времени -->
-        <div class="timeline">
-            <div class="timeline-line"></div>
-            
-            <!-- Точки на ленте. Обрати внимание на атрибут data-id -->
-            <div class="timeline-point" data-id="0" style="top: 10%;">
-                <span class="year">1789</span>
+    <!-- РАЗДЕЛ 1: ТАЙМЛАЙН -->
+    <section id="timeline-section" class="section">
+        <h2 class="section-title">Хронология событий</h2>
+        <div class="timeline-container">
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- Точек стало больше, координаты top раскиданы равномерно -->
+                <div class="timeline-point" data-id="0" style="top: 5%;"><span class="year">1789</span></div>
+                <div class="timeline-point" data-id="1" style="top: 20%;"><span class="year">1789</span></div>
+                <div class="timeline-point" data-id="2" style="top: 35%;"><span class="year">1791</span></div>
+                <div class="timeline-point" data-id="3" style="top: 50%;"><span class="year">1793</span></div>
+                <div class="timeline-point" data-id="4" style="top: 65%;"><span class="year">1793</span></div>
+                <div class="timeline-point" data-id="5" style="top: 80%;"><span class="year">1794</span></div>
+                <div class="timeline-point" data-id="6" style="top: 95%;"><span class="year">1799</span></div>
             </div>
-            <div class="timeline-point" data-id="1" style="top: 35%;">
-                <span class="year">1791</span>
-            </div>
-            <div class="timeline-point" data-id="2" style="top: 60%;">
-                <span class="year">1793</span>
-            </div>
-            <div class="timeline-point" data-id="3" style="top: 85%;">
-                <span class="year">1799</span>
-            </div>
-        </div>
 
-        <!-- Правая часть: Карточка с информацией -->
-        <div class="info-panel">
-            <div id="event-card" class="card">
-                <h2 id="event-title">Выбери событие</h2>
-                <p id="event-date">Нажми на точку на ленте времени слева, чтобы узнать подробности.</p>
-                <p id="event-desc"></p>
+            <div class="info-panel">
+                <div id="event-card" class="card">
+                    <h2 id="event-title">Выбери событие</h2>
+                    <p id="event-date">Нажми на точку на ленте времени слева, чтобы узнать подробности.</p>
+                    <p id="event-desc"></p>
+                </div>
             </div>
         </div>
-    </div>
+    </section>
+
+    <!-- РАЗДЕЛ 2: ДЕЙСТВУЮЩИЕ ЛИЦА -->
+    <section id="people-section" class="section bg-light">
+        <h2 class="section-title">Действующие лица</h2>
+        <div class="people-grid">
+            <!-- Карточка 1 -->
+            <div class="person-card">
+                <h3>Людовик XVI</h3>
+                <p class="role">Король Франции</p>
+                <p>Неуверенный в себе правитель, который унаследовал финансовый кризис. Не смог найти общий язык с революционерами и закончил жизнь на гильотине.</p>
+            </div>
+            <!-- Карточка 2 -->
+            <div class="person-card">
+                <h3>Максимилиан Робеспьер</h3>
+                <p class="role">Лидер якобинцев</p>
+                <p>Один из самых радикальных революционеров. Инициировал Эпоху террора, отправляя на гильотину всех несогласных. Позже был казнен своими же соратниками.</p>
+            </div>
+            <!-- Карточка 3 -->
+            <div class="person-card">
+                <h3>Наполеон Бонапарт</h3>
+                <p class="role">Генерал, Первый консул</p>
+                <p>Блестящий полководец, который использовал революцию как трамплин к власти. В 1799 году совершил переворот и покончил с революцией, став императором.</p>
+            </div>
+            <!-- Карточка 4 -->
+            <div class="person-card">
+                <h3>Мария-Антуанетта</h3>
+                <p class="role">Королева Франции</p>
+                <p>Жена Людовика XVI. Символ ненавистного народу «старого порядка». Её роскошный образ жизни вызывал ярость парижан. Казнена в 1793 году.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- РАЗДЕЛ 3: РАНДОМАЙЗЕР -->
+    <section id="randomizer-section" class="section">
+        <h2 class="section-title">Кто ты в революции?</h2>
+        <div class="randomizer-box">
+            <p>Нажми на кнопку, и история решит твою судьбу!</p>
+            <button id="random-btn">Узнать свою роль</button>
+            
+            <div id="result-container" class="hidden">
+                <h3 id="result-title">Твоя роль</h3>
+                <p id="result-desc"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Проект для зачета. 2026 год.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
