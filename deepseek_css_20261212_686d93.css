@@ -1,0 +1,119 @@
+/* Общие настройки */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif; /* Классический шрифт */
+    background-color: #f4ecd8; /* Цвет старой бумаги */
+    color: #2c2c2c;
+}
+
+/* Шапка сайта */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #8b0000, #b22222); /* Градиент красного */
+    color: #f4ecd8;
+    border-bottom: 5px solid #d4af37; /* Золотая рамка */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-style: italic;
+    margin-top: 10px;
+    font-size: 1.2em;
+}
+
+/* Контейнер для ленты и карточки */
+.timeline-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+/* Левая часть - Лента времени */
+.timeline {
+    position: relative;
+    width: 150px;
+    height: 500px;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background-color: #8b0000;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Точки на ленте */
+.timeline-point {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background-color: #d4af37; /* Золотой */
+    border: 3px solid #8b0000;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 2;
+}
+
+.timeline-point:hover {
+    background-color: #fff;
+    transform: translateX(-50%) scale(1.3);
+    box-shadow: 0 0 10px rgba(139, 0, 0, 0.5);
+}
+
+/* Подписи годов рядом с точками */
+.year {
+    position: absolute;
+    left: 35px;
+    top: -5px;
+    font-weight: bold;
+    color: #8b0000;
+    font-size: 1.1em;
+    white-space: nowrap;
+}
+
+/* Правая часть - Карточка */
+.info-panel {
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 20px;
+}
+
+.card {
+    background: #fffdf5;
+    padding: 30px;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    min-height: 200px;
+    transition: opacity 0.3s ease;
+}
+
+.card h2 {
+    color: #8b0000;
+    margin-top: 0;
+    border-bottom: 1px solid #d4af37;
+    padding-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 1.1em;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хронология Французской революции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Великая Французская Революция</h1>
+        <p>1789 — 1799. Свобода, равенство, братство.</p>
+    </header>
+
+    <div class="timeline-container">
+        <!-- Левая часть: Лента времени -->
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            
+            <!-- Точки на ленте. Обрати внимание на атрибут data-id -->
+            <div class="timeline-point" data-id="0" style="top: 10%;">
+                <span class="year">1789</span>
+            </div>
+            <div class="timeline-point" data-id="1" style="top: 35%;">
+                <span class="year">1791</span>
+            </div>
+            <div class="timeline-point" data-id="2" style="top: 60%;">
+                <span class="year">1793</span>
+            </div>
+            <div class="timeline-point" data-id="3" style="top: 85%;">
+                <span class="year">1799</span>
+            </div>
+        </div>
+
+        <!-- Правая часть: Карточка с информацией -->
+        <div class="info-panel">
+            <div id="event-card" class="card">
+                <h2 id="event-title">Выбери событие</h2>
+                <p id="event-date">Нажми на точку на ленте времени слева, чтобы узнать подробности.</p>
+                <p id="event-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
